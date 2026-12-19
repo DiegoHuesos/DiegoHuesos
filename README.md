@@ -2,7 +2,7 @@
 
 I’m a software engineer at Microsoft, where I build customer-facing features and test infrastructure for Microsoft 365 licensing.
 
-Explore my current portfolio at [diegohd.com](https://diegohd.com/) for case studies on my thesis, ChatApp, and Markdown to PDF.
+I write about the engineering decisions behind my projects at [diegohd.com](https://diegohd.com/).
 
 I enjoy building applications and thinking through how they’re designed, tested, and maintained. I’m also interested in using AI to make everyday engineering work easier, from investigating a failing build to automating end-to-end UI tests.
 
