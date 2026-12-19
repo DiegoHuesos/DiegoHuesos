@@ -6,9 +6,11 @@ I enjoy building applications and thinking through how they’re designed, teste
 
 ## Selected projects
 
-- [Image noise detection thesis](https://github.com/DiegoHuesos/python-cuda-image-noise-detection-thesis) — For my Computer Engineering thesis at ITAM, I compared CPU and CUDA implementations of DBSCAN to measure how much GPU acceleration helps when detecting noise in images.
-- [ChatApp](https://github.com/DiegoHuesos/mern-chat-app-project) — I connected a React client to Socket.IO for real-time messaging and an Express API backed by MongoDB so users can return to a conversation and read its history.
-- [Markdown to PDF](https://github.com/DiegoHuesos/node-markdown-to-pdf-tool-and-skill) — I built a Node.js command-line tool that renders local images and Mermaid diagrams in PDFs, then wrote a reusable agent skill that guides assistants through conversion and visual verification.
+- [Image noise detection thesis](https://github.com/DiegoHuesos/python-cuda-image-noise-detection-thesis) — For my Computer Engineering thesis at ITAM, I used DBSCAN to identify noise in images and compared a CPU implementation with a parallel GPU implementation written with CUDA.
+- [ChatApp](https://github.com/DiegoHuesos/mern-chat-app-project) — I used Socket.IO to deliver messages between browser sessions in real time and MongoDB to preserve conversation history. I verified that the same message was still available after restarting both the API and the database.
+- [Markdown to PDF](https://github.com/DiegoHuesos/node-markdown-to-pdf-tool-and-skill) — I built a Node.js command-line tool that includes local images and renders Mermaid diagrams in the exported PDF, then packaged the conversion and visual checks as a reusable agent skill.
+
+My pinned repositories also include work in parallel computing with OpenMP, route planning with A\*, distributed multiplayer games in Java, and a .NET storefront.
 
 ## Tools and interests
 
