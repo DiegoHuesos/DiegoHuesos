@@ -12,6 +12,8 @@ I enjoy building applications and thinking through how they’re designed, teste
 - [ChatApp](https://github.com/DiegoHuesos/mern-chat-app-project) — I built a real-time chat with Socket.IO and verified that MongoDB preserved the conversation history across API and database restarts.
 - [Markdown to PDF](https://github.com/DiegoHuesos/node-markdown-to-pdf-tool-and-skill) — I built a Node.js command-line tool that includes local images and renders Mermaid diagrams in the exported PDF, then packaged the conversion and visual checks as a reusable agent skill.
 
+I audited COMPTELG’s telecom catalog and built a bilingual redesign prototype. [See how I approached product search and mobile navigation.](https://diegohd.com/projects/comptelg.html)
+
 My pinned repositories also include work in parallel computing with OpenMP, route planning with A\*, distributed multiplayer games in Java, and a .NET storefront.
 
 ## Tools and interests
