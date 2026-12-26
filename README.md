@@ -19,3 +19,5 @@ My pinned repositories also include work in parallel computing with OpenMP, rout
 ## Tools and interests
 
 I work with C++, C#, TypeScript, React Native, Java and Python, and have built for iOS with Swift. I earned my bachelor’s degree in Computer Engineering from Instituto Tecnológico Autónomo de México (ITAM). I’m taking graduate-level computer science courses at the University of Washington’s Allen School, including machine learning.
+
+In my machine learning coursework at UW, I [compared three models on MNIST](https://diegohd.com/notes/comparing-three-models-on-mnist.html) to see how model size affected accuracy on handwritten digits.
